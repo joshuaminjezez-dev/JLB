@@ -1,0 +1,189 @@
+<style>
+.combo-white {
+    color: #E0E0E0;
+    text-shadow: 
+        0 0 5px #E0E0E0,
+        0 0 10px #E0E0E0,
+        0 0 20px #E0E0E0;
+    font-size: 50px;
+    animation: shake-white 3s infinite;
+}
+
+@keyframes shake-white {
+    0% { transform: translateX(-10px); }
+    50% { transform: translateX(10px); }
+    100% { transform: translateX(-10px); }
+}
+
+.combo-blue {
+    color: #0056E0;
+    text-shadow: 
+        0 0 5px  #0056E0,
+        0 0 10px #0056E0,
+        0 0 20px #0056E0;
+    font-size: 50px;
+    animation: shake-blue 0.8s infinite;
+}
+
+@keyframes shake-blue {
+    0% { transform: translateX(-8px); }
+    50% { transform: translateX(8px); }
+    100% { transform: translateX(-8px); }
+}
+
+.combo-purple {
+    color: #6D04B5;
+    text-shadow:
+        0 0 5px  #6D04B5,
+        0 0 10px #6D04B5,
+        0 0 20px #6D04B5;
+    font-size: 50px;
+
+    animation: bounce 0.6s ease-in-out infinite;
+}
+
+@keyframes bounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-15px); /* Moves up */
+    }
+}
+@keyframes shake-purple {
+    0% { transform: translateX(-4px); }
+    50% { transform: translateX(4px); }
+    100% { transform: translateX(-4px); }
+}
+
+.combo-golden {
+    color: #FFBB00;
+    text-shadow:
+      0 0 5px #FFBB00,
+      0 0 10px #FFBB00,
+      0 0 20px #FFBB00;
+    font-size: 36px; /* Smaller text */
+    animation: shake-golden 0.0s infinite;
+}
+
+@keyframes shake-golden {
+    0%   { transform: translateX(-8px); }
+    50%  { transform: translateX(8px); }
+    100% { transform: translateX(-8px); }
+}
+
+.combo-grey {
+  color: #fff;
+  text-shadow:
+    0 0 5px #fff,
+    0 0 10px #fff,
+    0 0 20px #00ffff,
+    0 0 40px #00ffff,
+    0 0 80px #00ffff;
+   font-size: 50px;
+  animation: neonPulse 2s infinite alternate;
+}
+
+@keyframes neonPulse {
+  from {
+    text-shadow:
+      0 0 5px #fff,
+      0 0 10px #fff,
+      0 0 20px #ffff,
+      0 0 40px #000000,
+      0 0 80px #000000;
+  }
+  to {
+    text-shadow:
+      0 0 2px #fff,
+      0 0 5px #fff,
+      0 0 10px #000000,
+      0 0 20px #000000,
+      0 0 40px #000000;
+  }
+}
+
+.combo-red {
+    display: inline-block;
+    font-size: 50px;
+    color: #FF0000;
+    text-shadow:
+      0 0 5px #FF0000,
+      0 0 10px #FF0000,
+      0 0 20px #FF0000;
+    animation: shake-bounce 0.6s infinite;
+}
+
+@keyframes shake-bounce {
+    0%   { transform: translate(0, 0); text-shadow: 0 0 5px #FF0000,0 0 10px #FF0000,0 0 20px #FF0000; }
+    10%  { transform: translate(-8px, -4px); text-shadow: 0 0 10px #FF0000,0 0 20px #FF0000,0 0 30px #FF0000; }
+    20%  { transform: translate(8px, -8px); text-shadow: 0 0 15px #FF0000,0 0 30px #FF0000,0 0 45px #FF0000; }
+    30%  { transform: translate(-8px, -12px); text-shadow: 0 0 10px #FF0000,0 0 20px #FF0000,0 0 30px #FF0000; }
+    40%  { transform: translate(8px, -16px); text-shadow: 0 0 15px #FF0000,0 0 30px #FF0000,0 0 45px #FF0000; }
+    50%  { transform: translate(0, -20px); text-shadow: 0 0 20px #FF0000,0 0 40px #FF0000,0 0 60px #FF0000; } 
+    60%  { transform: translate(-8px, -16px); text-shadow: 0 0 15px #FF0000,0 0 30px #FF0000,0 0 45px #FF0000; }
+    70%  { transform: translate(8px, -12px); text-shadow: 0 0 10px #FF0000,0 0 20px #FF0000,0 0 30px #FF0000; }
+    80%  { transform: translate(-8px, -8px); text-shadow: 0 0 10px #FF0000,0 0 20px #FF0000,0 0 30px #FF0000; }
+    90%  { transform: translate(8px, -4px); text-shadow: 0 0 10px #FF0000,0 0 20px #FF0000,0 0 30px #FF0000; }
+    100% { transform: translate(0, 0); text-shadow: 0 0 5px #FF0000,0 0 10px #FF0000,0 0 20px #FF0000; }  
+}
+
+.combo-black {
+font-size: 50px;
+color: #010203;
+text-shadow:
+0 0 5px #010203,
+0 0 10px #010203,
+0 0 15px #010203,
+0 0 20px #010203,
+0 0 30px #010203,
+0 0 40px #010203,
+0 0 50px #010203,
+0 0 60px #010203,
+0 0 70px #010203,
+0 0 80px #010203,
+0 0 90px #010203,
+0 0 100px #010203; 
+animation: shake-black 0.0s infinite;
+}
+
+@keyframes shake-black {
+    0%   { transform: translate(0, 0); text-shadow: 0 0 5px #010203,0 0 10px #010203,0 0 20px #010203; }
+    10%  { transform: translate(-8px, -4px); text-shadow: 0 0 10px #010203,0 0 20px #010203,0 0 30px #010203; }
+    20%  { transform: translate(8px, -8px); text-shadow: 0 0 15px #010203,0 0 30px #010203,0 0 45px #010203; }
+    30%  { transform: translate(-8px, -12px); text-shadow: 0 0 10px #010203,0 0 20px #010203,0 0 30px #010203; }
+    40%  { transform: translate(8px, -16px); text-shadow: 0 0 15px #010203,0 0 30px #010203,0 0 45px #010203; }
+    50%  { transform: translate(0, -20px); text-shadow: 0 0 20px #010203,0 0 40px #010203,0 0 60px #010203; } 
+    60%  { transform: translate(-8px, -16px); text-shadow: 0 0 15px #010203,0 0 30px #010203,0 0 45px #010203; }
+    70%  { transform: translate(8px, -12px); text-shadow: 0 0 10px #010203,0 0 20px #010203,0 0 30px #010203; }
+    80%  { transform: translate(-8px, -8px); text-shadow: 0 0 10px #010203,0 0 20px #010203,0 0 30px #010203; }
+    90%  { transform: translate(8px, -4px); text-shadow: 0 0 10px #010203,0 0 20px #010203,0 0 30px #010203; }
+    100% { transform: translate(0, 0); text-shadow: 0 0 5px #010203,0 0 10px #010203,0 0 20px #010203; }
+}
+
+</style>
+
+<h1 class="combo-white"> Hello! (हिंदी में नीचे) (मराठीत खाली)</h1>
+
+<h1 class="combo-purple">Royal Greetings, from the founder of the JLB!</h1>
+<h4 class="combo-golden"> We are happy to have you be curious about our QR code, 
+This is a message to join a club, if you are intrested.
+We play video games and occasionally have voice chats, and real life meetouts!
+However even if you join the club, it is not compulsory to be active
+There is no fee to this so you can join for fun
+Our main goal is to build a community of our own
+And have fun altoghether
+No one is inferior or superior in this club
+Everyone is equally superior as we are *Human*
+Therefore you can join and then stay inactive 
+But that's not supported as much since we want you Online
+However once a month we advertise our club 
+Using QR codes like this one
+And this is mandatory to send atleast one kind of advertisement
+Whether it brings people or not
+Like asking a friend to join 
+Or flying paper planes with these QR codes
+We have Ranks in our group 
+(Veteran, Caller, Attendor, etc) </h4>
+
+
